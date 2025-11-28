@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.8
+      - image: quay.io/tsscui/dotnet-basic-pjsbausf:github-7571dc806bc34ea30895182dee9610546e957407
         name: container-image  
